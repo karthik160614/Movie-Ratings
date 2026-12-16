@@ -34,6 +34,7 @@ body{
 .left-h li{
     list-style: none;
 }
+
 .left-h>nav>ul>li>a{
     text-decoration: none;
     color: white;
@@ -46,6 +47,12 @@ body{
     background-color:white;
     color: black;
     border-radius: 3px;
+}
+.left-h>nav>ul>li>i{
+    color:rgb(113, 168, 2);
+}
+.left-h>nav>ul>li>i:hover{
+    color:yellow;
 }
 .right-h{
     padding-left: 800px;
