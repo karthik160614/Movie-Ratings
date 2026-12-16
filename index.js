@@ -1,16 +1,17 @@
-const name1=document.getElementById('name');
-const password=document.getElementById("password");
-const submit=document.getElementById("submit");
-let x;
-let y;
-submit.onclick= function(){
-    x=name1.value;
-    y=password.value;
-    if(x!="" && y=="karthik16"){
-        window.location="../index.html";
-    }else{
-      document.getElementById("disp").textContent="Wrong password!";
-    }
+const nameInput=document.getElementById('name')
+const password=document.getElementById('password')
+const show=document.getElementById('show')
+const disp=document.getElementById('disp')
+show.onclick=()=>{
+const hidden=password.type==='password'
+password.type=hidden?'text':'password'
+show.textContent=hidden?'Hide':'Show'
 }
-window.alert("Please enter password as karthik16 to continue");
-
+document.getElementById('form').onsubmit=e=>{
+e.preventDefault()
+const user=nameInput.value.trim()
+if(!user){disp.textContent='Enter your name.';return}
+if(password.value!=='karthik16'){disp.textContent='Wrong password. Try again.';password.select();return}
+try{localStorage.setItem('er-user',user)}catch{}
+location.href='../index.html'
+}
