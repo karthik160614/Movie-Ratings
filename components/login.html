@@ -1,28 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-RATINGS</title>
-    <link rel="stylesheet" href="login.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in to E-Ratings</title>
+<link rel="stylesheet" href="login.css">
 </head>
 <body>
-    <div class="log-div">
-        <div class="logo1">
-        <img src="../assests/logo.jpg" class="img1">
-        <p>E-Ratings</p>
-        </div>
-        <div class="in1">
-        <lable>Name</lable>
-        <input type="text" placeholder="Name" class="d1" id="name">
-        </div>
-        <div class="in1">
-        <lable>Password</lable>
-        <input type="password" placeholder="Password" class="d1" id="password">
-        </div>
-        <a href="#" id="submit1"><button id="submit">Login</button></a>
-        <p id="disp"></p>
-    </div>
-    <script src="../index.js"></script>
+<form class="log-div" id="form">
+<img src="../assests/logo.jpg" alt="">
+<h1>Log in to E-Ratings</h1>
+<label for="name">Name</label>
+<input type="text" id="name" autocomplete="username" required>
+<label for="password">Password</label>
+<div class="pw">
+<input type="password" id="password" autocomplete="current-password" required>
+<button type="button" id="show">Show</button>
+</div>
+<p id="disp" role="alert"></p>
+<button id="submit">Log in</button>
+<small>Demo password: karthik16</small>
+<a href="../index.html">Continue without logging in</a>
+</form>
+<script src="../index.js"></script>
 </body>
 </html>
